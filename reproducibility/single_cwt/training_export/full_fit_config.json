@@ -1,0 +1,46 @@
+{
+  "observation": "G*h+n",
+  "architecture": "C2 single 32-scale CWT, learned-QKV multihead attention, existing reconstruction modules",
+  "training_sources": 60000,
+  "mask_views_per_source": 4,
+  "noise": "Fresh independent long-record stationary LISA noise per training exposure; same physical PSD, endpoints and crop law; physical masking before whitening",
+  "train_noise_seed_formula": "2090000000 + stage_offset + epoch*10000 + batch_index",
+  "stage_offset": {
+    "pilot": 0,
+    "full": 100000000
+  },
+  "fixed_new_validation_noise_seed": [
+    2082200000,
+    2082201499
+  ],
+  "validation_sources": 1500,
+  "validation_observations": 3000,
+  "validation_rule": "equal mean of original and fixed independent-noise observations; all sources retained",
+  "initial_lr": {
+    "new": 1e-05,
+    "inherited": 1e-06
+  },
+  "scheduler": {
+    "name": "ReduceLROnPlateau",
+    "factor": 0.5,
+    "patience": 8,
+    "minimum_lr_new": 1e-07,
+    "minimum_lr_inherited": 1e-08
+  },
+  "full": {
+    "min_epochs": 60,
+    "max_epochs": 180,
+    "early_stopping_patience": 35,
+    "batch": 128,
+    "checkpoint_seconds": 300
+  },
+  "promotion": "improved original full-population validation mismatch plus all existing MHA phase/SNR/tail guards and improved two-noise validation relative to preserved C2",
+  "model_state": "final_fit_start",
+  "anchor_state": "l2sp_reference",
+  "l2sp_strength": 0.4573917924760479,
+  "batch_size": 128,
+  "permutation_base_seed": 2026110241,
+  "ema_decay": 0.995,
+  "clip_global_grad_norm": 1.0,
+  "spectral_endpoints_excluded_from_overlap": true
+}

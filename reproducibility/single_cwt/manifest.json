@@ -1,0 +1,46 @@
+{
+  "artifact": "dgf_checkpoint_states.pt",
+  "sha256": "073ab145e49542d1a494dded3509fb69c1d8c545aaf4b219ac49e30a2b7a71bf",
+  "bytes": 24627742,
+  "final_fit_start": "Full single-CWT architecture, epoch 0. Equal to the single-CWT pilot epoch 6 EMA. Fresh AdamW and scheduler; the starting EMA equals this state.",
+  "l2sp_reference": "Inherited trainable tensors from the pretrained learned-QKV estimator, saved before the single-CWT replacement. Each tensor retains its named_parameters() key.",
+  "published_estimator": "Full single-CWT architecture, EMA selected at epoch 89 of the final fit.",
+  "training_path": [
+    "Waveform and coefficient pretraining followed by residual training",
+    "Learned-QKV migration with earlier frequency inputs",
+    "Single-bank CWT adaptation; retained epoch 25",
+    "Six-epoch pilot with refreshed noise and L2-SP; retained epoch 6 EMA",
+    "Full-population regularized training; retained epoch 89 EMA"
+  ],
+  "weights_only": true,
+  "train_seed": 2026110241,
+  "l2sp_strength": 0.4573917924760479,
+  "tensor_counts": {
+    "final_fit_start": 399,
+    "l2sp_reference": 349,
+    "published_estimator": 399
+  },
+  "anchor_elements": 1482057,
+  "scale_floor": 0.0001,
+  "verification": {
+    "checkpoint_components_exact": true,
+    "selected_pilot_equals_initial": true,
+    "pilot_end_ema_equals_initial": true,
+    "initial_and_final_strict_load": true,
+    "initial_penalty_exported_cpu_float64": 0.00045631264186619084,
+    "initial_penalty_archived_cuda_float32": 0.00045631264219991863
+  },
+  "archived_source_sha256": {
+    "full/sp/initial.pth": "cb257f35bc9cbeb62e0067bb00235ad05cd69c961d6569a6fb1c75d7bbbdbf4c",
+    "preserved/mha_best.pth": "490650b113d8942ed4bc12ecf7fe33da8436eb5ec64cbf9d6c8a73b7ea93441f",
+    "full/sp/best_qualified.pth": "ef528ada34b4873ec5bf9b95366be7c597e1d9d4ec7e3d48068b413ca21d5c2b",
+    "preserved/c2_best_25.pth": "c0ab03552cf4d5d8a71d1f2d1342bc1e1bfcd8b4c913b58b7d56a10cbf4d8220",
+    "pilot/sp/best_qualified.pth": "6af3b831bb48095be8f643e724cdf6c87fe5e0f9cbea51c15070978dc13ee5dd",
+    "run_training.py": "48e96c70c86478a1b1e5bdfa7edf2c2f93a682926a90397d8fa03955cd85488a",
+    "single_cwt.py": "2ba5860b8036f89005855b741d98608c4cf52deb0b57d69e2561e8c951f88400",
+    "preflight.json": "f5147d4cf991b1554e3d15e119c5784ea2884eaa3fefa5d417aeb67e0706398a",
+    "selection.json": "f64f9fef1026339414313b2da166c372c40191673bda2dd1f0c5211364016acd",
+    "full/sp/completed.json": "0cdb7d43f7c43a7f0aee41a6269327ebdafd9d2e5ea232eeceaf2aeebc4183bc"
+  },
+  "scope": "Weight tensors and model buffers for the final training-stage start, its regularization reference and evaluation. Training and evaluation use the data, calibration, implementation and configuration described in the manuscript. Historical training code also expects predecessor checkpoints while constructing the module graph."
+}

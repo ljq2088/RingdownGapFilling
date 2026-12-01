@@ -1,0 +1,195 @@
+{
+  "calibrated_psd": {
+    "file": "calibration_psd.npz",
+    "sha256": "79b825b04bbe1ac09790f70e23fbac6743dab75f710fb1dc70fea0f22c67a5b8",
+    "bytes": 22438,
+    "arrays": {
+      "psd": {
+        "shape": [
+          2,
+          529
+        ],
+        "dtype": "float64"
+      },
+      "hann_psd": {
+        "shape": [
+          2,
+          529
+        ],
+        "dtype": "float64"
+      },
+      "frequency_hz": {
+        "shape": [
+          529
+        ],
+        "dtype": "float64"
+      },
+      "seed_start": {
+        "shape": [],
+        "dtype": "int64"
+      },
+      "n_noise": {
+        "shape": [],
+        "dtype": "int64"
+      }
+    }
+  },
+  "validation_fresh": {
+    "file": "validation_fresh.npy",
+    "sha256": "5f7a0299b7c3fc2fef5fbb32e19fd079c5aa8019840c4ad8cb516758fab4a1f4",
+    "bytes": 12672128,
+    "shape": [
+      1500,
+      2,
+      1056
+    ],
+    "dtype": "float32"
+  },
+  "reference_two_noise_statistics": {
+    "file": "baseline_c2.json",
+    "sha256": "a97bbbc1c1ff51a02b1fe2cd43f80c4caa10b8b173a0f640be1cf785dac48398",
+    "bytes": 3078
+  },
+  "anchor_two_noise_statistics": {
+    "file": "baseline_mha.json",
+    "sha256": "895eed9b3722806141deb60b6b1476f393f072d16cb7eb136e2e882e6ea3a0a5",
+    "bytes": 3075
+  },
+  "train_target": {
+    "file": "train_target.npy",
+    "sha256": "a7d53913da58fcddad54bcbda3bf09bbb73e9ecc9ff58d0c9b04ae48432bcf0e",
+    "bytes": 506880128,
+    "shape": [
+      60000,
+      2,
+      1056
+    ],
+    "dtype": "float32"
+  },
+  "train_seeds": {
+    "file": "train_seeds.npy",
+    "sha256": "2d5668e6647f79d34b99d64ea19c7ee878be689038c0c298985d288f298d0da1",
+    "bytes": 480128,
+    "shape": [
+      60000
+    ],
+    "dtype": "int64"
+  },
+  "train_view_0_mask": {
+    "file": "mask.npy",
+    "sha256": "0d3870e2e3d5dd1034c6142d3a0d9a49ad5032b8d4103177b331f55ddc24299f",
+    "bytes": 63360128,
+    "shape": [
+      60000,
+      1056
+    ],
+    "dtype": "uint8"
+  },
+  "train_view_0_sign": {
+    "file": "sign.npy",
+    "sha256": "f210f541ad9083d85981befa426ddec67afe65e4d6bc31fa28c2678e7a1d37cb",
+    "bytes": 240128,
+    "shape": [
+      60000
+    ],
+    "dtype": "float32"
+  },
+  "train_view_1_mask": {
+    "file": "mask.npy",
+    "sha256": "05d26a0538bd83c6eeaa41ef869517c71ef560fe71fd2f049c17634be75edae9",
+    "bytes": 63360128,
+    "shape": [
+      60000,
+      1056
+    ],
+    "dtype": "uint8"
+  },
+  "train_view_1_sign": {
+    "file": "sign.npy",
+    "sha256": "92d611dc823e5d1a132054141db08f1d9ddcd4d1772dd909b5023878161e6558",
+    "bytes": 240128,
+    "shape": [
+      60000
+    ],
+    "dtype": "float32"
+  },
+  "train_view_2_mask": {
+    "file": "mask.npy",
+    "sha256": "d020c2fdc52212748c02da1ad0e6cd12c77012976b20b82228666ff8bb58cb47",
+    "bytes": 63360128,
+    "shape": [
+      60000,
+      1056
+    ],
+    "dtype": "uint8"
+  },
+  "train_view_2_sign": {
+    "file": "sign.npy",
+    "sha256": "84438d2aec37f075d78fbcb36b121f55ab1cf7fcc5da534c79eedb3f50be1d38",
+    "bytes": 240128,
+    "shape": [
+      60000
+    ],
+    "dtype": "float32"
+  },
+  "train_view_3_mask": {
+    "file": "mask.npy",
+    "sha256": "436b0f6a1d6b3477ab3700f7f4d71da366175fd2555e91c10c60083340227d53",
+    "bytes": 63360128,
+    "shape": [
+      60000,
+      1056
+    ],
+    "dtype": "uint8"
+  },
+  "train_view_3_sign": {
+    "file": "sign.npy",
+    "sha256": "f210f541ad9083d85981befa426ddec67afe65e4d6bc31fa28c2678e7a1d37cb",
+    "bytes": 240128,
+    "shape": [
+      60000
+    ],
+    "dtype": "float32"
+  },
+  "validation_target": {
+    "file": "validation_target.npy",
+    "sha256": "ca95d003f95b82a0521340b654ea29d8c81173a0ede1709d7536d65dc5be09cb",
+    "bytes": 12672128,
+    "shape": [
+      1500,
+      2,
+      1056
+    ],
+    "dtype": "float32"
+  },
+  "validation_seeds": {
+    "file": "validation_seeds.npy",
+    "sha256": "32ba5b17037c5fb61170f87270677f474983bf6c72100e4b83bee278740475c1",
+    "bytes": 12128,
+    "shape": [
+      1500
+    ],
+    "dtype": "int64"
+  },
+  "validation_view_0_mask": {
+    "file": "mask.npy",
+    "sha256": "80f4f6f54a5ece2c2de1398f8dbddfe5d9e0141af341d53b55f02ce32d7d8453",
+    "bytes": 1584128,
+    "shape": [
+      1500,
+      1056
+    ],
+    "dtype": "uint8"
+  },
+  "validation_view_0_obs": {
+    "file": "obs.npy",
+    "sha256": "178b3a8c65f62dd0286bd7471aa6658ece585da447ae0fa3f0f651d256e02a0e",
+    "bytes": 12672128,
+    "shape": [
+      1500,
+      2,
+      1056
+    ],
+    "dtype": "float32"
+  }
+}

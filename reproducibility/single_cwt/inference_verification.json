@@ -1,0 +1,25 @@
+{
+  "test_sources": 6000,
+  "state_entries": 399,
+  "test_mismatch": 0.006731155176787675,
+  "max_abs_per_source_mismatch_difference": 0.0,
+  "max_per_source_relative_waveform_difference": 0.0,
+  "checkpoint_files_opened": [
+    "dgf_checkpoint_states.pt"
+  ],
+  "strict_loads": [
+    "final_fit_start",
+    "published_estimator"
+  ],
+  "model_source_sha256": {
+    "single_cwt.py": "bb69d1a176be79950f759193b7c85f80470c0eaf424a3a5917209a5e791666eb",
+    "inherited/campaign.py": "1d298d03c0ea8de51848dc00c1506a0e0b7f4c95ea10d7e61e5beb4ea47eb44b",
+    "inherited/snapshot/prd_conditioned/model.py": "14c01d960f40dcd43c8102ab30d4fde6b4d9ae760778e06396822961b4a6f4a2",
+    "inherited/snapshot/prd_variable/model.py": "1116082d33ad89c5c0b40b4ed7d2f0b636155353a898652d42fda88c30d12971",
+    "inherited/snapshot/prd_tail/model.py": "610fb7fb611e4a0fff92acc23da9d5d25e9469b222a56bc8821fc3ee6be96ef1"
+  },
+  "loader_sha256": "9ba9fbbd5a92aca508f5375b71902f3d47f0cf1df65f1acbb1efb06937ff985f",
+  "weights_sha256": "073ab145e49542d1a494dded3509fb69c1d8c545aaf4b219ac49e30a2b7a71bf",
+  "torch_version": "2.8.0a0+git8faa225",
+  "device": "NVIDIA GeForce RTX 5080"
+}

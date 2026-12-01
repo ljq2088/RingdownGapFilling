@@ -1,0 +1,45 @@
+{
+  "hash_algorithm": "SHA-256",
+  "source_records": {
+    "attention_selection": {
+      "archive_relative_path": "ringdown_cwt_attention_20261031/selection_frozen.json",
+      "sha256": "85bf1ea2b93ab2510e88e8c8caa190559bd769d4f759d12b4601a5526e2fde6b"
+    },
+    "single_cwt_pilot_selection": {
+      "archive_relative_path": "ringdown_single_cwt_20261101/selection.json",
+      "sha256": "9f3cfabaa0ba1bfb619e3771a1689047781024ef078f62ff7ace36c7269617ef"
+    },
+    "single_cwt_full_completion": {
+      "archive_relative_path": "ringdown_regularized_20261102/preserved/c2_completed.json",
+      "sha256": "291af7d959a51329e86068e43c5b66fffc1c930aaaa38e6c3ee0b9ea9da94649"
+    },
+    "regularization_pilot_selection": {
+      "archive_relative_path": "ringdown_regularized_20261102/selection.json",
+      "sha256": "f64f9fef1026339414313b2da166c372c40191673bda2dd1f0c5211364016acd"
+    },
+    "regularized_training_protocol": {
+      "archive_relative_path": "ringdown_regularized_20261102/protocol.json",
+      "sha256": "e35abe45c05ec6ba77debcb639210625a2f5b3034ad1d80c38b1243738dbe101"
+    },
+    "training_driver": {
+      "archive_relative_path": "ringdown_regularized_20261102/run_training.py",
+      "sha256": "48e96c70c86478a1b1e5bdfa7edf2c2f93a682926a90397d8fa03955cd85488a"
+    },
+    "epoch_records": {
+      "archive_relative_path": "ringdown_regularized_20261102/full/sp/history.json",
+      "sha256": "d952248a65b91903e3062f3a4c1881f162fd5cda2859701c84e75427127dc7ec"
+    },
+    "final_selection": {
+      "archive_relative_path": "ringdown_regularized_20261102/full/sp/completed.json",
+      "sha256": "0cdb7d43f7c43a7f0aee41a6269327ebdafd9d2e5ea232eeceaf2aeebc4183bc"
+    },
+    "primary_test_summary": {
+      "archive_relative_path": "ringdown_regularized_20261102/final_results.json",
+      "sha256": "8d92835eaa1dee255843560431d122bcf236b307233eceb160bb6f0c1457cfb2"
+    }
+  },
+  "exported_file": {
+    "filename": "final_fit_epochs.csv",
+    "sha256": "6056426017734f36c618ef01b2561bb82ce9505ee29b2241760c5f2d8de76fc3"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "run_training.py": {
+    "campaign_relative_source": "run_training.py",
+    "sha256": "48e96c70c86478a1b1e5bdfa7edf2c2f93a682926a90397d8fa03955cd85488a"
+  },
+  "data_online.py": {
+    "campaign_relative_source": "data_online.py",
+    "sha256": "1e2dde9dbb9fee992c38c5baf4984fc6600961d81da48cae8998ebdaedebc94f"
+  },
+  "waveform_objective.py": {
+    "campaign_relative_source": "inherited/snapshot/prd_tail/objective.py",
+    "sha256": "4a8b2e554e96792da142f0d42a5d7f49b041c165d68850399accc1467c54cce3"
+  },
+  "tail_validation.py": {
+    "campaign_relative_source": "inherited/snapshot/prd_tail/validation.py",
+    "sha256": "c4ee900091c3460704918d1e747a7b6f783f3b13790cf21efe526ae8c4d9b76f"
+  }
+}
